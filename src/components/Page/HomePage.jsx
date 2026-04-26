@@ -9,7 +9,7 @@ export default function HomePage() {
     return (
         <div className="p-6 space-y-10">
             {Object.entries(grouped).map(([category, items]) => (
-                <div key={category}>
+                <div key={category} id={category}>
                     <h2 className="text-2xl font-bold mb-4 border-l-4 pl-3 border-black">
                         {category}
                     </h2>
