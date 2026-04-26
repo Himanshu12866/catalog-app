@@ -30,17 +30,14 @@ export default function Contact() {
             alert("An error occurred while submitting the form.");
             console.error("Form submission error:", error);
         }
-        console.log(form); // replace later with backend
-
+        console.log(form);
 
     };
 
     return (
         <div className="p-6 max-w-xl mx-auto">
             <h1 className="text-2xl font-bold mb-4">Contact</h1>
-
             <form onSubmit={handleSubmit} className="space-y-4">
-
                 <input
                     type="text"
                     placeholder="Name"
@@ -49,7 +46,6 @@ export default function Contact() {
                         setForm({ ...form, name: e.target.value })
                     }
                 />
-
                 <input
                     type="email"
                     placeholder="Email"
