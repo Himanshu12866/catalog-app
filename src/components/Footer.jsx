@@ -74,6 +74,12 @@ export default function Footer() {
                         Let’s build something meaningful.
                     </p>
                     <a href="mailto:manshu010m@gmail.com" className="text-sm mt-5 pt-5">Manshu010m@gmail.com</a>
+                    <p>
+                  <a href="https://github.com/Himanshu12866/catalog-app.git" target="_blank">
+
+                        View Repository
+                    </a>
+                    </p>
                 </div>
             </div>
 

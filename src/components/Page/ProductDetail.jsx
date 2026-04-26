@@ -1,13 +1,9 @@
-// src/pages/ItemDetail.jsx
 import { useParams, useNavigate } from "react-router-dom";
 import data from "../data/data.json";
-
 export default function ProductDetails() {
   const { category, name } = useParams();
   const navigate = useNavigate();
-
   const decodedName = decodeURIComponent(name);
-
   const item = data.find(
     (i) =>
       i.category === category &&

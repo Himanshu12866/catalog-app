@@ -1,6 +1,4 @@
-// src/pages/Home.jsx
 import data from "../data/data.json";
-
 import { useNavigate } from "react-router-dom";
 import { groupByCategory } from "../utils/grpcat";
 
